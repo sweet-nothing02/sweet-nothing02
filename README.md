@@ -35,9 +35,9 @@ Hi everyone! I'm **Kemran**, a Master's student in Computer Science studying at 
 ### 📂 Featured Projects
 
 #### 🧠 AI & Productivity Tools
-- **[grains.ai]()** | *Next.js, Supabase, ShadcnUI, Gemini API*
+- **[grains.ai](https://github.com/sweet-nothing02/grains-ai)** | *Next.js, Supabase, ShadcnUI, Gemini API*
   - A personal productivity tool that saves and summarizes web pages using LLMs. Features a decoupled, modular API integration utility.
-- **[PrivacyLens]()** | *Browser Extension, FastAPI, Gemini API*
+- **[PrivacyLens](https://github.com/souheil-djelloul/Privacey_lens)** | *Browser Extension, FastAPI, Gemini API*
   - An AI-powered browser extension co-developed in a 5-person remote team that parses site privacy policies into plain-English quality ratings.
 
 #### 🌐 Full-Stack & Systems
